@@ -1,1 +1,7 @@
-### MAC OS LINKS
+## NOTEWORTHY LINKS
+
+### MAC OS
+
+### LINUX / VPS SERVERS
+
+### MISC
